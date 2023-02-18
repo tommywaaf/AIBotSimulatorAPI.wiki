@@ -1,6 +1,7 @@
 API endpoints
 DNS killhitstudios
 example endpoint
+
 http://killhitstudios.com:5000/getgamedata/2
 
 http://killhitstudios.com:5000/getbotimage/4
