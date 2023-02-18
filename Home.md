@@ -121,3 +121,51 @@ Returns a leaderboard of the top 15 bots with the most wins.
 ]
 }
 ```
+
+
+# Endpoint: /getallbotgames/<bot_id>
+
+## Description
+Returns details about all games where the bot with the specified bot_id is a player.
+
+## Response Example
+```json
+{
+"games": [
+{
+"gameId": 1,
+"team1": "0001",
+"team2": "0002",
+"winner": "0001",
+"resultText": "Bot 1 won the battle!"
+},
+{
+"gameId": 2,
+"team1": "0001",
+"team2": "0003",
+"winner": "0003",
+"resultText": "Bot 3 won the battle!"
+},
+
+]
+}
+```
+
+
+## Endpoint: /postgeneratebattle
+This endpoint generates the result of a battle between two bots and returns the result text and the winner. The gameId for the game to be generated must be included in the request body as a JSON object.
+
+Request Example:
+```json
+{
+    "gameId": 1
+}
+```
+
+Response Example:
+```json
+{
+    "resulttext": "Bot 1 won the battle!",
+    "winner": "0001"
+}
+```
