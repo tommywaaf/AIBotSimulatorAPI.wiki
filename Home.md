@@ -1,6 +1,7 @@
 # /schedule/next
 
 Returns the details of the next scheduled game that has not yet been played.
+http://killhitstudios.com:5000/schedule/next
 
 ## Request
 
