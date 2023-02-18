@@ -94,7 +94,7 @@ Returns details about the next 20 games with no winner.
 "team1": "2",
 "team2": "4"
 },
-...
+
 ]
 }
 ```
@@ -117,7 +117,7 @@ Returns a leaderboard of the top 15 bots with the most wins.
 "botId": "2",
 "wins": 9
 },
-...
+
 ]
 }
 ```
