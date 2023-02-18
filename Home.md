@@ -40,7 +40,7 @@ GET /getbotimage/2
 
 ## Response:
 HTTP 200 OK
-Content-Type: image/jpeg
+Content-Type: image/png
 
 <Image data for bot with bot_id "2">
 
