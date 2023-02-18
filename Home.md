@@ -74,3 +74,50 @@ This endpoint returns the details for the game with the specified game_id.
 "resulttext": "Bot 1 won the battle!"
 }
 ```
+
+# Endpoint: /getnext20games
+
+## Description
+Returns details about the next 20 games with no winner.
+
+## Response Example
+```json
+{
+"games": [
+{
+"gameId": 1,
+"team1": "1",
+"team2": "2"
+},
+{
+"gameId": 2,
+"team1": "2",
+"team2": "4"
+},
+...
+]
+}
+```
+
+
+# Endpoint: /getleaderboard
+
+## Description
+Returns a leaderboard of the top 15 bots with the most wins.
+
+## Response Example
+```json
+{
+"leaderboard": [
+{
+"botId": "1",
+"wins": 10
+},
+{
+"botId": "2",
+"wins": 9
+},
+...
+]
+}
+```
