@@ -2,9 +2,9 @@
 
 Returns the details of the next scheduled game that has not yet been played.
 
-== Request
+## Request
 
-=== Method
+### Method
 
 GET
 
