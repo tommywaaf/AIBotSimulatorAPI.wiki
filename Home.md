@@ -60,3 +60,17 @@ This endpoint returns the details for the bot with the specified `bot_id`.
     "imageId": "5e8b3f3c086f9a6d4a6b4f6c"
 }
 ```
+
+## Endpoint: /getgamedata/<game_id>
+This endpoint returns the details for the game with the specified game_id.
+
+### Response Example
+```json
+{
+"gameId": 1,
+"team1": "0001",
+"team2": "0002",
+"winner": "0001",
+"resulttext": "Bot 1 won the battle!"
+}
+```
