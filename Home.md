@@ -8,23 +8,23 @@ Returns the details of the next scheduled game that has not yet been played.
 
 GET
 
-=== URL path
+### URL path
 
 /schedule/next
 
-== Response
+## Response
 
-=== Success response
+### Success response
 
-==== Status code
+#### Status code
 
 200
 
-==== Response format
+#### Response format
 
 JSON
 
-==== Response fields
+#### Response fields
 
 | Field         | Type   | Description                                 |
 |---------------|--------|---------------------------------------------|
@@ -32,7 +32,7 @@ JSON
 | `team1`       | object | The details of team 1 in the game.           |
 | `team2`       | object | The details of team 2 in the game.           |
 
-==== `team1` and `team2` fields
+#### `team1` and `team2` fields
 
 | Field               | Type   | Description                                          |
 |---------------------|--------|------------------------------------------------------|
@@ -48,33 +48,33 @@ JSON
 
 Returns the details of a bot with the specified ID.
 
-== Request
+## Request
 
-=== Method
+### Method
 
 GET
 
-=== URL path
+### URL path
 
 /bots/:bot_id
 
-=== Request parameters
+### Request parameters
 
 `bot_id` (required): The unique ID of the bot to retrieve.
 
-== Response
+## Response
 
-=== Success response
+### Success response
 
-==== Status code
+#### Status code
 
 200
 
-==== Response format
+#### Response format
 
 JSON
 
-==== Response fields
+#### Response fields
 
 | Field               | Type   | Description                                          |
 |---------------------|--------|------------------------------------------------------|
@@ -85,17 +85,17 @@ JSON
 | `botId`             | string | The unique ID of the bot.                             |
 | `imageId`           | string | The unique ID of the bot's image.                      |
 
-=== Error responses
+### Error responses
 
-==== Status code
+#### Status code
 
 404
 
-==== Response format
+#### Response format
 
 JSON
 
-==== Response fields
+#### Response fields
 
 | Field  | Type   | Description           |
 |--------|--------|-----------------------|
@@ -105,33 +105,33 @@ JSON
 
 Returns the details of a game with the specified ID.
 
-== Request
+## Request
 
-=== Method
+### Method
 
 GET
 
-=== URL path
+### URL path
 
 /schedule/:game_id
 
-=== Request parameters
+### Request parameters
 
 `game_id` (required): The unique ID of the game to retrieve.
 
-== Response
+## Response
 
-=== Success response
+### Success response
 
-==== Status code
+#### Status code
 
 200
 
-==== Response format
+#### Response format
 
 JSON
 
-==== Response fields
+#### Response fields
 
 | Field         | Type   | Description                                 |
 |---------------|--------|---------------------------------------------|
@@ -141,7 +141,7 @@ JSON
 | `winner`      | string | The ID of the winning bot, if known.         |
 | `resulttext`  | string | The text result of the game, if known.       |
 
-==== `team1` and `team2` fields
+#### `team1` and `team2` fields
 
 | Field               | Type   | Description                                          |
 |---------------------|--------|------------------------------------------------------|
@@ -152,49 +152,49 @@ JSON
 | `botId`             | string | The unique ID of the bot.                           |
 | `imageId`           | string | The unique ID of the bot's image.                    |
 
-=== Error responses
+### Error responses
 
-==== Status code
+#### Status code
 
 400
 
-==== Response format
+#### Response format
 
 JSON
 
-==== Response fields
+#### Response fields
 
 # /schedule/<number_to_fetch>
 
 Returns the details of the next scheduled games that have not yet been played, up to the specified number.
 
-== Request
+## Request
 
-=== Method
+### Method
 
 GET
 
-=== URL path
+### URL path
 
 /schedule/:number_to_fetch
 
-=== Request parameters
+### Request parameters
 
 `number_to_fetch` (required): The number of games to retrieve.
 
-== Response
+## Response
 
-=== Success response
+### Success response
 
-==== Status code
+#### Status code
 
 200
 
-==== Response format
+#### Response format
 
 JSON
 
-==== Response fields
+#### Response fields
 
 An array of game objects, each with the following fields:
 
@@ -204,7 +204,7 @@ An array of game objects, each with the following fields:
 | `team1`       | object | The details of team 1 in the game.           |
 | `team2`       | object | The details of team 2 in the game.           |
 
-==== `team1` and `team2` fields
+#### `team1` and `team2` fields
 
 | Field               | Type   | Description                                          |
 |---------------------|--------|------------------------------------------------------|
@@ -215,17 +215,17 @@ An array of game objects, each with the following fields:
 | `botId`             | string | The unique ID of the bot.                           |
 | `imageId`           | string | The unique ID of the bot's image.                    |
 
-=== Error responses
+### Error responses
 
-==== Status code
+#### Status code
 
 404
 
-==== Response format
+#### Response format
 
 JSON
 
-==== Response fields
+#### Response fields
 
 | Field  | Type   | Description           |
 |--------|--------|-----------------------|
@@ -235,29 +235,29 @@ JSON
 
 Returns a leaderboard of the top bots based on their number of wins.
 
-== Request
+## Request
 
-=== Method
+### Method
 
 GET
 
-=== URL path
+### URL path
 
 /bots/leaderboard
 
-== Response
+## Response
 
-=== Success response
+### Success response
 
-==== Status code
+#### Status code
 
 200
 
-==== Response format
+#### Response format
 
 JSON
 
-==== Response fields
+#### Response fields
 
 An array of bot objects, each with the following fields:
 
@@ -267,17 +267,17 @@ An array of bot objects, each with the following fields:
 | `wins`        | int    | The number of wins for the bot.     |
 | `losses`      | int    | The number of losses for the bot.   |
 
-=== Error responses
+### Error responses
 
-==== Status code
+#### Status code
 
 404
 
-==== Response format
+#### Response format
 
 JSON
 
-==== Response fields
+#### Response fields
 
 | Field  | Type   | Description           |
 |--------|--------|-----------------------|
@@ -287,33 +287,33 @@ JSON
 
 Returns a list of all games that the specified bot has played in.
 
-== Request
+## Request
 
-=== Method
+### Method
 
 GET
 
-=== URL path
+### URL path
 
 /bots/:bot_id/games
 
-=== Request parameters
+### Request parameters
 
 `bot_id` (required): The unique ID of the bot.
 
-== Response
+## Response
 
-=== Success response
+### Success response
 
-==== Status code
+#### Status code
 
 200
 
-==== Response format
+#### Response format
 
 JSON
 
-==== Response fields
+#### Response fields
 
 An array of game objects, each with the following fields:
 
@@ -323,7 +323,7 @@ An array of game objects, each with the following fields:
 | `team1`       | object | The details of team 1 in the game.           |
 | `team2`       | object | The details of team 2 in the game.           |
 
-==== `team1` and `team2` fields
+#### `team1` and `team2` fields
 
 | Field               | Type   | Description                                          |
 |---------------------|--------|------------------------------------------------------|
@@ -334,17 +334,17 @@ An array of game objects, each with the following fields:
 | `botId`             | string | The unique ID of the bot.                           |
 | `imageId`           | string | The unique ID of the bot's image.                    |
 
-=== Error responses
+### Error responses
 
-==== Status code
+#### Status code
 
 404
 
-==== Response format
+#### Response format
 
 JSON
 
-==== Response fields
+#### Response fields
 
 | Field  | Type   | Description           |
 |--------|--------|-----------------------|
@@ -354,21 +354,21 @@ JSON
 
 Runs a battle between the two bots of a game and returns the winner and the result text.
 
-== Request
+## Request
 
-=== Method
+### Method
 
 POST
 
-=== URL path
+### URL path
 
 /battles/:game_id
 
-=== Request parameters
+### Request parameters
 
 `game_id` (required): The unique ID of the game.
 
-=== Request body
+### Request body
 
 The request body must be a JSON object with a `gameId` field set to the ID of the game.
 
@@ -379,50 +379,50 @@ Example:
 }
 
 
-== Response
+## Response
 
-=== Success response
+### Success response
 
-==== Status code
+#### Status code
 
 200
 
-==== Response format
+#### Response format
 
 JSON
 
-==== Response fields
+#### Response fields
 
 | Field        | Type   | Description                                 |
 |--------------|--------|---------------------------------------------|
 | `winner`     | string | The unique ID of the winning bot.            |
 | `resulttext` | string | The result text generated by OpenAI API.     |
 
-=== Error responses
+### Error responses
 
-==== Status code
+#### Status code
 
 400
 
-==== Response format
+#### Response format
 
 JSON
 
-==== Response fields
+#### Response fields
 
 | Field  | Type   | Description           |
 |--------|--------|-----------------------|
 | `error` | string | The error message.     |
 
-==== Status code
+#### Status code
 
 404
 
-==== Response format
+#### Response format
 
 JSON
 
-==== Response fields
+#### Response fields
 
 | Field  | Type   | Description           |
 |--------|--------|-----------------------|
