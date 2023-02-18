@@ -9,7 +9,7 @@ GET /getnextgame
 ## Response:
 HTTP 200 OK
 Content-Type: application/json
-```
+```json
 {
     "gameId": 123,
     "team1": {
@@ -52,9 +52,9 @@ This endpoint returns the details for the bot with the specified `bot_id`.
 
 ```json
 {
-    "botId": "0001",
+    "botId": "1",
     "name": "Bot 1",
-    "battleCapability": 100,
+    "battleCapability": "string of text,
     "wins": 5,
     "losses": 3,
     "imageId": "5e8b3f3c086f9a6d4a6b4f6c"
