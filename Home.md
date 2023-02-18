@@ -68,9 +68,9 @@ This endpoint returns the details for the game with the specified game_id.
 ```json
 {
 "gameId": 1,
-"team1": "0001",
-"team2": "0002",
-"winner": "0001",
+"team1": "botId",
+"team2": "botId",
+"winner": "botId",
 "resulttext": "Bot 1 won the battle!"
 }
 ```
