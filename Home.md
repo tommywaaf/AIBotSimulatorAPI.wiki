@@ -428,7 +428,7 @@ JSON
 |--------|--------|-----------------------|
 | `error` | string | The error message.     |
 
-# /bots/image/<bot_id>
+# /bots/<bot_id>/image
 
 Returns the image of the specified bot.
 
@@ -440,7 +440,7 @@ GET
 
 ### URL path
 
-/bots/image/:bot_id
+/bots/:bot_id/image
 
 ### Request parameters
 
