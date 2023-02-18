@@ -427,3 +427,45 @@ JSON
 | Field  | Type   | Description           |
 |--------|--------|-----------------------|
 | `error` | string | The error message.     |
+
+# /bots/image/<bot_id>
+
+Returns the image of the specified bot.
+
+## Request
+
+### Method
+
+GET
+
+### URL path
+
+/bots/image/:bot_id
+
+### Request parameters
+
+`bot_id` (required): The unique ID of the bot.
+
+## Response
+
+### Success response
+
+#### Status code
+
+200
+
+#### Response format
+
+png
+
+### Error responses
+
+#### Status code
+
+404
+
+#### Response format
+
+png image
+
+
