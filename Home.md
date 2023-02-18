@@ -113,7 +113,7 @@ GET
 
 ### URL path
 
-/schedule/:game_id
+/schedule/game/:game_id
 
 ### Request parameters
 
