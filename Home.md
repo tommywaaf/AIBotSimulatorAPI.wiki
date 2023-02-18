@@ -37,7 +37,7 @@ JSON
 | Field               | Type   | Description                                          |
 |---------------------|--------|------------------------------------------------------|
 | `name`              | string | The name of the bot representing the team.           |
-| `battleCapability`  | int    | The battle capability of the bot representing the team. |
+| `battleCapability`  | strin  | The battle capability of the bot representing the team. |
 | `wins`              | int    | The number of wins for the bot.                     |
 | `losses`            | int    | The number of losses for the bot.                   |
 | `botId`             | string | The unique ID of the bot.                           |
