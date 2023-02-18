@@ -1,8 +1,8 @@
 API endpoints
 DNS killhitstudios
 example endpoint
-/nhttp://killhitstudios.com:5000/getgamedata/2
-/nhttp://killhitstudios.com:5000/getbotimage/4
+#http://killhitstudios.com:5000/getgamedata/2
+#http://killhitstudios.com:5000/getbotimage/4
 
 # Endpoint: /getnextgame
 
