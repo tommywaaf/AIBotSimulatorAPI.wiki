@@ -54,7 +54,7 @@ This endpoint returns the details for the bot with the specified `bot_id`.
 {
     "botId": "1",
     "name": "Bot 1",
-    "battleCapability": "string of text,
+    "battleCapability": "string of text",
     "wins": 5,
     "losses": 3,
     "imageId": "5e8b3f3c086f9a6d4a6b4f6c"
