@@ -9,7 +9,7 @@ GET /getnextgame
 ## Response:
 HTTP 200 OK
 Content-Type: application/json
-
+```
 {
     "gameId": 123,
     "team1": {
@@ -29,7 +29,7 @@ Content-Type: application/json
         "imageId": "abc456"
     }
 }
-
+```
 # Endpoint: /getbotimage/<bot_id>
 
 ## Description:
