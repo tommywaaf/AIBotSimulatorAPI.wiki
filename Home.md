@@ -138,8 +138,8 @@ JSON
 | `gameId`      | int    | The unique ID of the game.                             |
 | `team1`       | object | The details of team 1 in the game.                     |
 | `team2`       | object | The details of team 2 in the game.                     |
-| `winner`      | string | The ID of the winning bot, not set until played.       |*
-| `resulttext`  | string | The text result of the game, not set until played.     |*
+| `winner`      | string | The ID of the winning bot, not set until played.       |
+| `resulttext`  | string | The text result of the game, not set until played.     |
 
 #### `team1` and `team2` fields
 
