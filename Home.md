@@ -101,7 +101,7 @@ JSON
 |--------|--------|-----------------------|
 | `error` | string | The error message.     |
 
-# /schedule/<game_id>
+# /schedule/game/<game_id>
 
 Returns the details of a game with the specified ID.
 
