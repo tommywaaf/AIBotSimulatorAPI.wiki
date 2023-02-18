@@ -43,3 +43,20 @@ HTTP 200 OK
 Content-Type: image/jpeg
 
 <Image data for bot with bot_id "2">
+
+# Endpoint: /getbotdata/<bot_id>
+
+This endpoint returns the details for the bot with the specified `bot_id`.
+
+## Response Example
+
+```json
+{
+    "botId": "0001",
+    "name": "Bot 1",
+    "battleCapability": 100,
+    "wins": 5,
+    "losses": 3,
+    "imageId": "5e8b3f3c086f9a6d4a6b4f6c"
+}
+```
