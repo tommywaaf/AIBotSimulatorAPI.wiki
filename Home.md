@@ -50,6 +50,7 @@ JSON
 
 Returns the details of a bot with the specified ID.
 
+http://killhitstudios.com:5000/bots/4
 ## Request
 
 ### Method
@@ -106,6 +107,8 @@ JSON
 # /schedule/<game_id>/game
 
 Returns the details of a game with the specified ID.
+
+http://killhitstudios.com:5000/schedule/4/game
 
 ## Request
 
@@ -169,6 +172,8 @@ JSON
 # /schedule/<number_to_fetch>
 
 Returns the details of the next scheduled games that have not yet been played, up to the specified number.
+
+http://killhitstudios.com:5000/schedule/4
 
 ## Request
 
@@ -237,6 +242,8 @@ JSON
 
 Returns a leaderboard of the top bots based on their number of wins.
 
+http://killhitstudios.com:5000/bots/leaderboard
+
 ## Request
 
 ### Method
@@ -287,7 +294,9 @@ JSON
 
 # /bots/<bot_id>/games
 
-Returns a list of all games that the specified bot has played in.
+Returns a list of all games that the specified bot will or has played in.
+
+http://killhitstudios.com:5000/bots/3/games
 
 ## Request
 
@@ -355,6 +364,7 @@ JSON
 # /battles/<game_id>
 
 Runs a battle between the two bots of a game and returns the winner and the result text.
+Dont test once running. 
 
 ## Request
 
