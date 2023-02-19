@@ -444,6 +444,8 @@ JSON
 
 Returns the image of the specified bot.
 
+http://killhitstudios.com:5000/bots/3/image
+
 ## Request
 
 ### Method
